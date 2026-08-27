@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>PupRoutine - Stats</title>
+<!-- Fonts and Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {},
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Public Sans"],
+                        "display": ["Public Sans"],
+                        "body": ["Public Sans"],
+                        "label": ["Public Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            user-select: none;
+        }
+        body {
+            font-family: 'Public Sans', sans-serif;
+            background-color: #fafafa;
+        }
+        .stats-card {
+            border: 1px solid #f0f0f0;
+            border-radius: 8px;
+        }
+        .progress-bar-bg {
+            background-color: #f3f4f6;
+            height: 6px;
+            border-radius: 3px;
+            overflow: hidden;
+        }
+        .progress-bar-fill {
+            background-color: #15803d; /* green-700 */
+            height: 100%;
+            border-radius: 3px;
+        }
+        .chart-bar {
+            width: 12px;
+            border-radius: 2px 2px 0 0;
+            transition: height 0.3s ease;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-neutral-50 dark:bg-neutral-950 text-neutral-900 dark:text-neutral-100 min-h-screen pb-20">
+<!-- TopAppBar -->
+<header class="bg-white dark:bg-neutral-900 border-b border-neutral-100 dark:border-neutral-800 fixed top-0 w-full z-50 flex justify-between items-center px-4 h-14 w-full">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-neutral-200">
+<img class="w-full h-full object-cover" data-alt="A profile portrait of a happy, well-groomed Brown French Bulldog named Bruno sitting in a bright, modern minimalist living room with soft morning light. The aesthetic is clean and professional, matching a premium pet care application's high-key light mode style. The colors are natural and warm with a focus on high-quality pet photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDWfHSPBtBgnUJA8JApBItKC_raHijgAbcAKds0jaozom8o8s640BA7jBn8Jq3k2Qhc79iyvkKu_-j-T9fBy0UyBnjrphXLtJNTnPQTwUuc0unCziCaur9WahwTV0Vy5s0-hWSkhZWLtBiZgmXb2pNdcsORUYxB5Ouwaamy_jYO_0de73EuXiTl3GPU-9tUwWNGT45LGHs2_x5oUELTAXyHTy0kDPkWo8Vfue_33U_Fc6NDVV9tPYtyhYWh57phj4bH6YXvSxv-tYJb"/>
+</div>
+<h1 class="text-xl font-black text-green-800 dark:text-green-500 font-headline">Bruno</h1>
+</div>
+<button class="text-neutral-500 dark:text-neutral-400 active:opacity-80 transition-opacity p-2 hover:bg-neutral-50 dark:hover:bg-neutral-800 rounded-full">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="pt-20 px-4 max-w-md mx-auto space-y-6">
+<!-- Section: Title -->
+<section>
+<h2 class="text-lg font-bold text-neutral-800 dark:text-neutral-100">Weekly Stats</h2>
+<p class="text-sm text-neutral-500 dark:text-neutral-400">Monday, Oct 23 – Sunday, Oct 29</p>
+</section>
+<!-- Section: Metric Rows -->
+<section class="space-y-3">
+<div class="bg-white dark:bg-neutral-900 p-4 stats-card shadow-sm">
+<div class="flex justify-between items-center mb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-green-700 dark:text-green-400 text-xl">restaurant</span>
+<span class="text-sm font-semibold">Meals</span>
+</div>
+<span class="text-xs font-medium text-neutral-600 dark:text-neutral-400">21/21</span>
+</div>
+<div class="progress-bar-bg">
+<div class="progress-bar-fill w-full"></div>
+</div>
+</div>
+<div class="bg-white dark:bg-neutral-900 p-4 stats-card shadow-sm">
+<div class="flex justify-between items-center mb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-green-700 dark:text-green-400 text-xl">directions_walk</span>
+<span class="text-sm font-semibold">Walks</span>
+</div>
+<span class="text-xs font-medium text-neutral-600 dark:text-neutral-400">14/14</span>
+</div>
+<div class="progress-bar-bg">
+<div class="progress-bar-fill w-full"></div>
+</div>
+</div>
+<div class="bg-white dark:bg-neutral-900 p-4 stats-card shadow-sm">
+<div class="flex justify-between items-center mb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-green-700 dark:text-green-400 text-xl">pets</span>
+<span class="text-sm font-semibold">Potty Success</span>
+</div>
+<span class="text-xs font-medium text-neutral-600 dark:text-neutral-400">28/28</span>
+</div>
+<div class="progress-bar-bg">
+<div class="progress-bar-fill w-full"></div>
+</div>
+</div>
+<div class="bg-white dark:bg-neutral-900 p-4 stats-card shadow-sm">
+<div class="flex justify-between items-center mb-2">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-green-700 dark:text-green-400 text-xl">medication</span>
+<span class="text-sm font-semibold">Medicine Adherence</span>
+</div>
+<span class="text-xs font-medium text-neutral-600 dark:text-neutral-400">7/7</span>
+</div>
+<div class="progress-bar-bg">
+<div class="progress-bar-fill w-full"></div>
+</div>
+</div>
+</section>
+<!-- Section: Activity Trend -->
+<section class="bg-white dark:bg-neutral-900 p-4 stats-card shadow-sm">
+<h3 class="text-sm font-bold text-neutral-800 dark:text-neutral-200 mb-4">Activity Trend</h3>
+<div class="flex justify-between items-end h-32 px-2">
+<div class="flex flex-col items-center gap-2">
+<div class="chart-bar bg-green-200 dark:bg-green-800/30" style="height: 60%;"></div>
+<span class="text-[10px] text-neutral-400 uppercase">Mon</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="chart-bar bg-green-200 dark:bg-green-800/30" style="height: 85%;"></div>
+<span class="text-[10px] text-neutral-400 uppercase">Tue</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="chart-bar bg-green-200 dark:bg-green-800/30" style="height: 70%;"></div>
+<span class="text-[10px] text-neutral-400 uppercase">Wed</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="chart-bar bg-green-700 dark:bg-green-500" style="height: 95%;"></div>
+<span class="text-[10px] font-bold text-green-700 dark:text-green-400 uppercase">Thu</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="chart-bar bg-green-200 dark:bg-green-800/30" style="height: 40%;"></div>
+<span class="text-[10px] text-neutral-400 uppercase">Fri</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="chart-bar bg-green-200 dark:bg-green-800/30" style="height: 55%;"></div>
+<span class="text-[10px] text-neutral-400 uppercase">Sat</span>
+</div>
+<div class="flex flex-col items-center gap-2">
+<div class="chart-bar bg-green-200 dark:bg-green-800/30" style="height: 90%;"></div>
+<span class="text-[10px] text-neutral-400 uppercase">Sun</span>
+</div>
+</div>
+</section>
+<!-- Section: Insight Row -->
+<section class="bg-green-50 dark:bg-green-900/10 p-4 rounded-lg flex gap-3 items-start border border-green-100 dark:border-green-900/30">
+<span class="material-symbols-outlined text-green-700 dark:text-green-400">lightbulb</span>
+<p class="text-sm leading-relaxed text-green-900 dark:text-green-200">
+<span class="font-bold">Insight:</span> Potty breaks are usually about 3 hours apart. Consider a walk around 2:00 PM today.
+            </p>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="bg-white dark:bg-neutral-900 border-t border-neutral-100 dark:border-neutral-800 fixed bottom-0 w-full z-50 flex justify-around items-center h-16 w-full px-2 pb-safe">
+<!-- Routine -->
+<button class="flex flex-col items-center justify-center text-neutral-500 dark:text-neutral-400 px-3 py-1 hover:text-green-600 dark:hover:text-green-300 active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1">today</span>
+<span class="font-label text-xs font-medium">Routine</span>
+</button>
+<!-- Reminders -->
+<button class="flex flex-col items-center justify-center text-neutral-500 dark:text-neutral-400 px-3 py-1 hover:text-green-600 dark:hover:text-green-300 active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1">notifications</span>
+<span class="font-label text-xs font-medium">Reminders</span>
+</button>
+<!-- Stats (Active) -->
+<button class="flex flex-col items-center justify-center text-green-700 dark:text-green-400 bg-green-50 dark:bg-green-900/20 rounded-xl px-3 py-1 active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">bar_chart</span>
+<span class="font-label text-xs font-medium">Stats</span>
+</button>
+<!-- Settings -->
+<button class="flex flex-col items-center justify-center text-neutral-500 dark:text-neutral-400 px-3 py-1 hover:text-green-600 dark:hover:text-green-300 active:scale-95 transition-transform duration-150">
+<span class="material-symbols-outlined mb-1">settings</span>
+<span class="font-label text-xs font-medium">Settings</span>
+</button>
+</nav>
+</body></html>

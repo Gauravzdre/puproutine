@@ -1,0 +1,24 @@
+packages:
+  - .
+
+allowBuilds:
+  '@firebase/util': true
+  protobufjs: true
+minimumReleaseAgeExclude:
+  - '@expo/cli@57.0.11 || 57.0.12'
+  - '@expo/inline-modules@0.1.4'
+  - '@expo/local-build-cache-provider@57.0.5'
+  - '@expo/log-box@57.0.2'
+  - '@expo/metro-runtime@57.0.8'
+  - '@expo/prebuild-config@57.0.10'
+  - '@expo/ui@57.0.8 || 57.0.9'
+  - babel-preset-expo@57.0.5
+  - expo-asset@57.0.8
+  - expo-constants@57.0.8 || 57.0.9
+  - expo-modules-core@57.0.8 || 57.0.9
+  - expo-router@57.0.9 || 57.0.10
+  - expo-system-ui@57.0.2
+  - expo@57.0.9 || 57.0.10
+  - '@expo/router-server@57.0.5'
+  - expo-image@57.0.2
+  - expo-linking@57.0.5

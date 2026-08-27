@@ -1,0 +1,14 @@
+<svg width="652" height="652" viewBox="0 0 652 652" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="326" cy="326" r="292" fill="#F7FBF6"/>
+<ellipse cx="205" cy="322" rx="58" ry="98" transform="rotate(-22 205 322)" fill="#4F7D5A"/>
+<ellipse cx="447" cy="322" rx="58" ry="98" transform="rotate(22 447 322)" fill="#4F7D5A"/>
+<ellipse cx="326" cy="344" rx="150" ry="136" fill="#0B5D3E"/>
+<ellipse cx="326" cy="374" rx="78" ry="60" fill="#F7FBF6"/>
+<circle cx="266" cy="311" r="16" fill="#26352D"/>
+<circle cx="386" cy="311" r="16" fill="#26352D"/>
+<ellipse cx="326" cy="363" rx="22" ry="16" fill="#26352D"/>
+<path d="M326 379C315 400 291 404 278 397" stroke="#26352D" stroke-width="12" stroke-linecap="round"/>
+<path d="M326 379C337 400 361 404 374 397" stroke="#26352D" stroke-width="12" stroke-linecap="round"/>
+<path d="M170 273C220 161 354 126 459 190C565 254 596 391 526 493C455 596 314 621 212 550" stroke="#DDEB82" stroke-width="28" stroke-linecap="round"/>
+<path d="M448 192L505 135" stroke="#DDEB82" stroke-width="28" stroke-linecap="round"/>
+</svg>

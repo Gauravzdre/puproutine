@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PupRoutine - Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {},
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Public Sans", "sans-serif"],
+                        "display": ["Public Sans", "sans-serif"],
+                        "body": ["Public Sans", "sans-serif"],
+                        "label": ["Public Sans", "sans-serif"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Public Sans', sans-serif;
+            background-color: #FAFAFA; /* Warm white */
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-neutral-900 pb-20 pt-16 selection:bg-green-100 selection:text-green-900">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center px-4 h-16 w-full fixed top-0 z-50 bg-white border-b border-neutral-100">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden border border-neutral-200 shrink-0">
+<img alt="Bruno the dog" class="w-full h-full object-cover" data-alt="A close-up portrait of a friendly Golden Retriever dog named Bruno. The lighting is bright and cheerful, suggesting a sunny morning indoors. The style is highly realistic photographic, fitting perfectly within a clean, warm-white app interface aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-tywtFiE30Tq7hLIsTDTfiJ1FdNSNoevZ4p0hWRWw5FI2OLJJ9JGsGD9lYFC2wpRmzy8NgwHglv20Df-ofXDdyRK-vW3eYUo4Ld6Vc2Sj4vPu7Zhz5FZyQNfsrpXRDbGFW_ckHZU4SfgO5igJOp45shFYwelCt9AZ3F3ooCN_TLD8HAfTgmnSP9ibwkCXJMEUvGZl1hG1T8FdX5a8n6a2qdG0BlVT2GDOCEW87J_-xu4OAW_sOJQ6A8v528I5Zlj1WvcLUk_2SMnm"/>
+</div>
+<div class="flex flex-col">
+<span class="text-xl font-headline font-bold text-green-700 leading-none">PupRoutine</span>
+<span class="font-body text-xs font-medium text-neutral-500">Bruno • All good!</span>
+</div>
+</div>
+<button aria-label="Toggle theme" class="w-10 h-10 flex items-center justify-center rounded-full text-neutral-500 hover:bg-neutral-50 transition-colors active:scale-95">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+</header>
+<main class="px-4 py-6 max-w-lg mx-auto w-full space-y-6">
+<!-- Status Summary Area -->
+<section class="bg-white border border-neutral-200 rounded-lg p-4 flex flex-col gap-2 shadow-sm">
+<h2 class="font-label text-xs uppercase tracking-wider text-neutral-500 font-semibold mb-1">Last 24 Hours</h2>
+<div class="flex flex-wrap gap-2">
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-green-50 text-green-700 text-sm font-medium border border-green-100">
+<span class="material-symbols-outlined text-base">restaurant</span>
+                    3 meals
+                </div>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-blue-50 text-blue-700 text-sm font-medium border border-blue-100">
+<span class="material-symbols-outlined text-base">directions_walk</span>
+                    2 walks
+                </div>
+<div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-amber-50 text-amber-700 text-sm font-medium border border-amber-100">
+<span class="material-symbols-outlined text-base">water_drop</span>
+                    4 potty
+                </div>
+</div>
+</section>
+<!-- Action Grid -->
+<section>
+<h2 class="font-headline text-lg font-bold text-neutral-900 mb-3">Quick Actions</h2>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+<!-- Locked Action Example -->
+<button class="relative flex flex-col items-center justify-center p-4 h-28 rounded-lg border border-neutral-200 bg-neutral-100 cursor-not-allowed opacity-80" disabled="">
+<span class="material-symbols-outlined text-3xl mb-2 text-neutral-400">restaurant</span>
+<span class="font-label text-sm font-semibold text-neutral-500">Fed</span>
+<span class="absolute bottom-2 text-[10px] text-neutral-400 text-center leading-tight mt-1 px-1">Already fed<br/>(12m ago)</span>
+<span class="material-symbols-outlined absolute top-2 right-2 text-sm text-neutral-400">lock</span>
+</button>
+<!-- Available Actions -->
+<button class="flex flex-col items-center justify-center p-4 h-28 rounded-lg border border-green-200 bg-white hover:bg-green-50 active:bg-green-100 transition-colors shadow-sm text-green-700 group">
+<span class="material-symbols-outlined text-3xl mb-2 group-hover:scale-110 transition-transform duration-200">directions_walk</span>
+<span class="font-label text-sm font-semibold">Walked</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 h-28 rounded-lg border border-green-200 bg-white hover:bg-green-50 active:bg-green-100 transition-colors shadow-sm text-green-700 group">
+<span class="material-symbols-outlined text-3xl mb-2 group-hover:scale-110 transition-transform duration-200">water_drop</span>
+<span class="font-label text-sm font-semibold">Potty</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 h-28 rounded-lg border border-green-200 bg-white hover:bg-green-50 active:bg-green-100 transition-colors shadow-sm text-green-700 group">
+<span class="material-symbols-outlined text-3xl mb-2 group-hover:scale-110 transition-transform duration-200">sports_tennis</span>
+<span class="font-label text-sm font-semibold">Played</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 h-28 rounded-lg border border-green-200 bg-white hover:bg-green-50 active:bg-green-100 transition-colors shadow-sm text-green-700 group">
+<span class="material-symbols-outlined text-3xl mb-2 group-hover:scale-110 transition-transform duration-200">content_cut</span>
+<span class="font-label text-sm font-semibold">Groomed</span>
+</button>
+<button class="flex flex-col items-center justify-center p-4 h-28 rounded-lg border border-green-200 bg-white hover:bg-green-50 active:bg-green-100 transition-colors shadow-sm text-green-700 group">
+<span class="material-symbols-outlined text-3xl mb-2 group-hover:scale-110 transition-transform duration-200">medication</span>
+<span class="font-label text-sm font-semibold">Medicine</span>
+</button>
+</div>
+</section>
+<!-- Timeline Section -->
+<section>
+<div class="flex justify-between items-end mb-4">
+<h2 class="font-headline text-lg font-bold text-neutral-900">Today's Timeline</h2>
+<a class="text-sm font-medium text-green-600 hover:text-green-700" href="#">View All</a>
+</div>
+<div class="relative pl-6 space-y-6 before:absolute before:inset-0 before:ml-2 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-neutral-200 before:to-transparent">
+<!-- Event 1 -->
+<div class="relative flex items-center justify-between">
+<div class="absolute left-0 -ml-[23px] w-6 h-6 rounded-full bg-white border-2 border-neutral-200 flex items-center justify-center z-10 shadow-sm">
+<span class="material-symbols-outlined text-[12px] text-neutral-400">medication</span>
+</div>
+<div class="pl-3 w-full">
+<div class="flex justify-between items-baseline mb-0.5">
+<span class="text-sm font-semibold text-neutral-800">Medicine given</span>
+<span class="text-xs text-neutral-500 font-medium">7:00 PM</span>
+</div>
+</div>
+</div>
+<!-- Event 2 -->
+<div class="relative flex items-center justify-between">
+<div class="absolute left-0 -ml-[23px] w-6 h-6 rounded-full bg-white border-2 border-amber-200 flex items-center justify-center z-10 shadow-sm">
+<span class="material-symbols-outlined text-[12px] text-amber-500">water_drop</span>
+</div>
+<div class="pl-3 w-full">
+<div class="flex justify-between items-baseline mb-0.5">
+<span class="text-sm font-semibold text-neutral-800">Bruno peed</span>
+<span class="text-xs text-neutral-500 font-medium">4:20 PM</span>
+</div>
+</div>
+</div>
+<!-- Event 3 -->
+<div class="relative flex items-center justify-between">
+<div class="absolute left-0 -ml-[23px] w-6 h-6 rounded-full bg-white border-2 border-blue-200 flex items-center justify-center z-10 shadow-sm">
+<span class="material-symbols-outlined text-[12px] text-blue-500">directions_walk</span>
+</div>
+<div class="pl-3 w-full">
+<div class="flex justify-between items-baseline mb-0.5">
+<span class="text-sm font-semibold text-neutral-800">Mom walked Bruno</span>
+<span class="text-xs text-neutral-500 font-medium">12:45 PM</span>
+</div>
+</div>
+</div>
+<!-- Event 4 -->
+<div class="relative flex items-center justify-between">
+<div class="absolute left-0 -ml-[23px] w-6 h-6 rounded-full bg-white border-2 border-green-200 flex items-center justify-center z-10 shadow-sm">
+<span class="material-symbols-outlined text-[12px] text-green-500">restaurant</span>
+</div>
+<div class="pl-3 w-full">
+<div class="flex justify-between items-baseline mb-0.5">
+<span class="text-sm font-semibold text-neutral-800">Gaurav fed Bruno</span>
+<span class="text-xs text-neutral-500 font-medium">8:10 AM</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Next Reminder Sticky-ish -->
+<div class="bg-neutral-900 text-white rounded-lg p-3 flex items-center justify-between shadow-md mb-4 mt-2">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-neutral-800 flex items-center justify-center">
+<span class="material-symbols-outlined text-sm">alarm</span>
+</div>
+<div>
+<span class="text-xs text-neutral-400 block leading-tight">Up Next</span>
+<span class="text-sm font-medium">Dinner at 8:00 PM</span>
+</div>
+</div>
+<button class="text-xs bg-white text-neutral-900 px-3 py-1.5 rounded font-medium hover:bg-neutral-200 transition-colors">Done</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center h-16 px-2 bg-white border-t border-neutral-100">
+<a class="flex flex-col items-center justify-center text-green-600 font-bold tap-highlight-transparent active:opacity-70 group w-1/4" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform fill">pets</span>
+<span class="font-label text-[10px] uppercase tracking-wider">Routine</span>
+</a>
+<a class="flex flex-col items-center justify-center text-neutral-400 hover:text-green-500 tap-highlight-transparent active:opacity-70 group w-1/4" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform">history</span>
+<span class="font-label text-[10px] uppercase tracking-wider">Timeline</span>
+</a>
+<a class="flex flex-col items-center justify-center text-neutral-400 hover:text-green-500 tap-highlight-transparent active:opacity-70 group w-1/4" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform">analytics</span>
+<span class="font-label text-[10px] uppercase tracking-wider">Stats</span>
+</a>
+<a class="flex flex-col items-center justify-center text-neutral-400 hover:text-green-500 tap-highlight-transparent active:opacity-70 group w-1/4" href="#">
+<span class="material-symbols-outlined mb-1 group-hover:scale-110 transition-transform">settings</span>
+<span class="font-label text-[10px] uppercase tracking-wider">Settings</span>
+</a>
+</nav>
+</body></html>

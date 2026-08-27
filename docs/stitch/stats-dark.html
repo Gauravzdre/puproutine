@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        // Custom colors defined for PupRoutine Dark Mode
+                        "brand-primary": "#4ade80", // text-green-400
+                        "surface-dark": "#171717", // bg-neutral-900
+                        "surface-elevated": "#262626", // bg-neutral-800
+                        "on-surface": "#f5f5f5", // text-neutral-100
+                        "on-surface-muted": "#a3a3a3", // text-neutral-400
+                        "border-subtle": "#262626" // border-neutral-800
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    fontFamily: {
+                        "headline": ["Public Sans", "sans-serif"],
+                        "display": ["Public Sans", "sans-serif"],
+                        "body": ["Public Sans", "sans-serif"],
+                        "label": ["Public Sans", "sans-serif"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body {
+            background-color: #171717;
+            color: #f5f5f5;
+            font-family: 'Public Sans', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .progress-fill {
+            transition: width 1s ease-in-out;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased select-none">
+<!-- TopAppBar -->
+<header class="bg-neutral-900 border-b border-neutral-800 w-full top-0 sticky z-50 flex items-center justify-between px-4 py-3 h-14">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-neutral-800 border border-neutral-700">
+<img class="w-full h-full object-cover" data-alt="A professional studio portrait of a friendly brown border collie dog against a dark, moody background with soft studio lighting. The aesthetic is clean, high-contrast, and modern, fitting a premium pet care application's dark mode design language with deep shadows and sharp focus on the dog's expressive face." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAwLDwVZBFA_cE1Df0HoIwym10QFHzeclxOUN91BqcKaaVqehnsAeuHoWw3jRVUVUkq9rboLD3eYz64HbHuB-HZuEcFf0T9ZbohuytioA0BJK79wYCycTNAbRPTD4n2jhC3EgiKSb4VWknVM17DCt0wHkDr7DquA8wPTKhVn_e7y4wmPGspKwxMeu74glOy-Ugx3dnplqJfKWsY1lK0G8jFQ7xZto9C-oooPxJKkz1LWZykKFtSg_na8BnxcaknCrtSErhKxbykBa4J"/>
+</div>
+<span class="font-headline text-lg font-bold text-neutral-100">Bruno</span>
+</div>
+<button class="text-green-400 hover:bg-neutral-800 transition-colors p-2 rounded-lg active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="dark_mode">dark_mode</span>
+</button>
+</header>
+<main class="max-w-md mx-auto px-4 pt-6 pb-24 space-y-8">
+<!-- Screen Title Section -->
+<section>
+<h1 class="text-2xl font-bold text-neutral-100 tracking-tight">Weekly Stats</h1>
+<p class="text-sm text-neutral-400 mt-1">Monday, Oct 23 – Sunday, Oct 29</p>
+</section>
+<!-- Metric Rows -->
+<section class="space-y-4">
+<!-- Meals -->
+<div class="bg-neutral-900 border border-neutral-800 rounded-lg p-4">
+<div class="flex justify-between items-center mb-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-400" data-icon="restaurant">restaurant</span>
+<span class="text-sm font-medium text-neutral-200">Meals</span>
+</div>
+<span class="text-sm font-bold text-neutral-100">21/21</span>
+</div>
+<div class="h-2 w-full bg-neutral-800 rounded-full overflow-hidden">
+<div class="h-full bg-green-400 rounded-full w-full"></div>
+</div>
+</div>
+<!-- Walks -->
+<div class="bg-neutral-900 border border-neutral-800 rounded-lg p-4">
+<div class="flex justify-between items-center mb-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-400" data-icon="directions_walk">directions_walk</span>
+<span class="text-sm font-medium text-neutral-200">Walks</span>
+</div>
+<span class="text-sm font-bold text-neutral-100">14/14</span>
+</div>
+<div class="h-2 w-full bg-neutral-800 rounded-full overflow-hidden">
+<div class="h-full bg-green-400 rounded-full w-full"></div>
+</div>
+</div>
+<!-- Potty Success -->
+<div class="bg-neutral-900 border border-neutral-800 rounded-lg p-4">
+<div class="flex justify-between items-center mb-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-400" data-icon="potted_plant">potted_plant</span>
+<span class="text-sm font-medium text-neutral-200">Potty Success</span>
+</div>
+<span class="text-sm font-bold text-neutral-100">28/28</span>
+</div>
+<div class="h-2 w-full bg-neutral-800 rounded-full overflow-hidden">
+<div class="h-full bg-green-400 rounded-full w-full"></div>
+</div>
+</div>
+<!-- Medicine Adherence -->
+<div class="bg-neutral-900 border border-neutral-800 rounded-lg p-4">
+<div class="flex justify-between items-center mb-3">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-green-400" data-icon="medical_services">medical_services</span>
+<span class="text-sm font-medium text-neutral-200">Medicine Adherence</span>
+</div>
+<span class="text-sm font-bold text-neutral-100">7/7</span>
+</div>
+<div class="h-2 w-full bg-neutral-800 rounded-full overflow-hidden">
+<div class="h-full bg-green-400 rounded-full w-full"></div>
+</div>
+</div>
+</section>
+<!-- Trend Section -->
+<section class="bg-neutral-900 border border-neutral-800 rounded-lg p-4">
+<h2 class="text-xs font-bold uppercase tracking-widest text-neutral-400 mb-6">Activity Trend</h2>
+<div class="flex justify-between items-end h-32 gap-2">
+<!-- Day Columns -->
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-neutral-800 rounded-t-sm h-[60%]"></div>
+<span class="text-[10px] text-neutral-500 font-bold">MON</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-neutral-800 rounded-t-sm h-[85%]"></div>
+<span class="text-[10px] text-neutral-500 font-bold">TUE</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-neutral-800 rounded-t-sm h-[70%]"></div>
+<span class="text-[10px] text-neutral-500 font-bold">WED</span>
+</div>
+<!-- Highlighted THU -->
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-green-400 rounded-t-sm h-[95%]"></div>
+<span class="text-[10px] text-green-400 font-bold">THU</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-neutral-800 rounded-t-sm h-[40%]"></div>
+<span class="text-[10px] text-neutral-500 font-bold">FRI</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-neutral-800 rounded-t-sm h-[20%]"></div>
+<span class="text-[10px] text-neutral-500 font-bold">SAT</span>
+</div>
+<div class="flex-1 flex flex-col items-center gap-2">
+<div class="w-full bg-neutral-800 rounded-t-sm h-[10%]"></div>
+<span class="text-[10px] text-neutral-500 font-bold">SUN</span>
+</div>
+</div>
+</section>
+<!-- Insight Row -->
+<section class="bg-green-400/10 border border-green-900/30 rounded-lg p-4 flex gap-4">
+<div class="flex-shrink-0">
+<span class="material-symbols-outlined text-green-400" data-icon="lightbulb">lightbulb</span>
+</div>
+<div>
+<p class="text-sm leading-relaxed text-green-100">
+<span class="font-bold">Insight:</span> Potty breaks are usually about 3 hours apart. Consider a walk around 2:00 PM today.
+                </p>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-neutral-900 border-t border-neutral-800">
+<!-- Routine -->
+<a class="flex flex-col items-center justify-center text-neutral-400 p-2 hover:text-green-300 active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="event_repeat">event_repeat</span>
+<span class="font-label text-xs uppercase tracking-wider mt-1">Routine</span>
+</a>
+<!-- Timeline -->
+<a class="flex flex-col items-center justify-center text-neutral-400 p-2 hover:text-green-300 active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="timeline">timeline</span>
+<span class="font-label text-xs uppercase tracking-wider mt-1">Timeline</span>
+</a>
+<!-- Stats (Active) -->
+<a class="flex flex-col items-center justify-center text-green-400 font-bold bg-neutral-800 rounded-xl p-2 active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="leaderboard" style="font-variation-settings: 'FILL' 1;">leaderboard</span>
+<span class="font-label text-xs uppercase tracking-wider mt-1">Stats</span>
+</a>
+<!-- Settings -->
+<a class="flex flex-col items-center justify-center text-neutral-400 p-2 hover:text-green-300 active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined text-[24px]" data-icon="settings">settings</span>
+<span class="font-label text-xs uppercase tracking-wider mt-1">Settings</span>
+</a>
+</nav>
+<script>
+        // Micro-interactions for navigation
+        document.querySelectorAll('nav a').forEach(item => {
+            item.addEventListener('click', (e) => {
+                // In a real app, this would handle routing. 
+                // For this UI demo, we'll just show the click effect via the active:scale classes.
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,59 @@
+- generic [ref=f2e8]:
+  - generic [ref=f2e10]:
+    - generic [ref=f2e13]:
+      - generic [ref=f2e14]: PupRoutine
+      - generic [ref=f2e15]: Bruno - All good!
+    - switch "Toggle dark mode" [ref=f2e16] [cursor=pointer]
+  - generic [ref=f2e18]:
+    - generic [ref=f2e19]:
+      - generic [ref=f2e20]: Last 24 Hours
+      - generic [ref=f2e21]:
+        - generic [ref=f2e22]: 3 meals
+        - generic [ref=f2e24]: 2 walks
+        - generic [ref=f2e26]: 4 potty
+      - generic [ref=f2e28]: Loading saved routine...
+    - generic [ref=f2e29]:
+      - generic [ref=f2e30]: Quick Actions
+      - generic [ref=f2e31]:
+        - button "Fed. Already fed (12m ago)" [ref=f2e32] [cursor=pointer]:
+          - generic [ref=f2e33]: Fed
+          - generic [ref=f2e34]: Already fed (12m ago)
+        - button "Log Walked" [ref=f2e35] [cursor=pointer]:
+          - generic [ref=f2e36]: Walked
+        - button "Log Potty" [ref=f2e37] [cursor=pointer]:
+          - generic [ref=f2e38]: Potty
+        - button "Log Played" [ref=f2e39] [cursor=pointer]:
+          - generic [ref=f2e40]: Played
+        - button "Log Groomed" [ref=f2e41] [cursor=pointer]:
+          - generic [ref=f2e42]: Groomed
+        - button "Log Medicine" [ref=f2e43] [cursor=pointer]:
+          - generic [ref=f2e44]: Medicine
+    - generic [ref=f2e45]:
+      - generic [ref=f2e46]:
+        - generic [ref=f2e47]: Today's Timeline
+        - generic [ref=f2e48]: View All
+      - generic [ref=f2e49]:
+        - generic [ref=f2e52]:
+          - generic [ref=f2e53]: Medicine given
+          - generic [ref=f2e54]: 7:00 PM
+        - generic [ref=f2e57]:
+          - generic [ref=f2e58]: Bruno peed
+          - generic [ref=f2e59]: 4:20 PM
+        - generic [ref=f2e62]:
+          - generic [ref=f2e63]: Mom walked Bruno
+          - generic [ref=f2e64]: 12:45 PM
+        - generic [ref=f2e67]:
+          - generic [ref=f2e68]: Gaurav fed Bruno
+          - generic [ref=f2e69]: 8:10 AM
+  - generic [ref=f2e71]:
+    - generic [ref=f2e73]:
+      - generic [ref=f2e74]: Up Next
+      - generic [ref=f2e75]: Dinner at 8:00 PM
+    - button "Log dinner reminder" [ref=f2e76] [cursor=pointer]:
+      - generic [ref=f2e77]: Done
+  - generic [ref=f2e79]:
+    - button "Routine" [ref=f2e80] [cursor=pointer]
+    - button "Timeline" [ref=f2e82] [cursor=pointer]
+    - button "Medical" [ref=f2e84] [cursor=pointer]
+    - button "Stats" [ref=f2e86] [cursor=pointer]
+    - button "Settings" [ref=f2e88] [cursor=pointer]

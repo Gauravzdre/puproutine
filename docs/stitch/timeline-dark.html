@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PupRoutine - Timeline</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        neutral: {
+                            50: '#fafafa',
+                            100: '#f5f5f5',
+                            200: '#e5e5e5',
+                            300: '#d4d4d4',
+                            400: '#a3a3a3',
+                            500: '#737373',
+                            600: '#525252',
+                            700: '#404040',
+                            800: '#262626',
+                            900: '#171717',
+                            950: '#0a0a0a',
+                        },
+                        green: {
+                            300: '#a3d8ae',
+                            400: '#8fc99b',
+                            500: '#7ab787',
+                        }
+                    },
+                    fontFamily: {
+                        headline: ["Public Sans", "sans-serif"],
+                        display: ["Public Sans", "sans-serif"],
+                        body: ["Public Sans", "sans-serif"],
+                        label: ["Public Sans", "sans-serif"],
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        md: "0.375rem",
+                        lg: "0.5rem",
+                        xl: "0.75rem",
+                        full: "9999px"
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+        /* Hide scrollbar for horizontal scrolling but keep functionality */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-neutral-950 text-neutral-100 min-h-screen pb-24">
+<!-- TopAppBar (Small style) -->
+<header class="w-full top-0 sticky bg-neutral-900 border-b border-neutral-800 z-40">
+<div class="flex items-center justify-between px-4 py-3 w-full">
+<div class="flex items-center gap-3">
+<img class="w-8 h-8 rounded-full object-cover" data-alt="A small, close-up photograph of an adorable golden retriever dog's face, serving as a profile picture avatar. The lighting is soft and natural, emphasizing the dog's warm expression. The background is slightly blurred to keep focus on the dog. Designed to fit within a small circular frame in a dark mode mobile UI." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOYbGQbtWgXxoutUMcHVQPghwFlzn9ZYmFwo66eIzCKRbNdOx26Ash05qYQfcHVIuq-_ZO1oB_eVg-UUkCrYzvIsoF_6MLg12GtaaNdHI03AnS22aQWdRKVCbv25_cKKi6AXY3TpVOblKojL4NjCZUBItWcpwaLg7LsYYAi5Ov1mb_4MN7KaMUopwE0AD92TYKFrsYYI5ZcSQEQCCieg3GgyiFwvVk_Kl17KmjQx6_uDQZuowVBsL7aamc7Q1Sbi1M4i_su-e2LCap"/>
+<span class="font-headline text-lg font-bold text-neutral-100">Bruno</span>
+</div>
+<button class="text-neutral-400 hover:text-green-400 hover:bg-neutral-800 transition-colors active:scale-95 transition-transform p-2 rounded-lg">
+<span class="material-symbols-outlined">dark_mode</span>
+</button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="px-4 py-6">
+<!-- Header -->
+<div class="mb-6">
+<h1 class="text-3xl font-display font-bold text-neutral-50 tracking-tight">Today's Timeline</h1>
+<p class="text-neutral-400 text-sm mt-1 font-body">Thursday, Oct 26</p>
+</div>
+<!-- Filter Chips -->
+<div class="flex overflow-x-auto gap-2 pb-2 mb-6 hide-scrollbar -mx-4 px-4 snap-x">
+<button class="snap-start shrink-0 px-4 py-1.5 bg-green-400 text-neutral-950 rounded-md font-label text-sm font-semibold active:scale-95 transition-transform">
+                All
+            </button>
+<button class="snap-start shrink-0 px-4 py-1.5 bg-neutral-800 text-neutral-300 rounded-md font-label text-sm font-medium hover:bg-neutral-700 active:scale-95 transition-transform">
+                Meals
+            </button>
+<button class="snap-start shrink-0 px-4 py-1.5 bg-neutral-800 text-neutral-300 rounded-md font-label text-sm font-medium hover:bg-neutral-700 active:scale-95 transition-transform">
+                Walks
+            </button>
+<button class="snap-start shrink-0 px-4 py-1.5 bg-neutral-800 text-neutral-300 rounded-md font-label text-sm font-medium hover:bg-neutral-700 active:scale-95 transition-transform">
+                Potty
+            </button>
+<button class="snap-start shrink-0 px-4 py-1.5 bg-neutral-800 text-neutral-300 rounded-md font-label text-sm font-medium hover:bg-neutral-700 active:scale-95 transition-transform">
+                Medicine
+            </button>
+</div>
+<!-- Event List -->
+<div class="relative">
+<!-- Vertical Timeline Line (subtle) -->
+<div class="absolute left-[70px] top-4 bottom-4 w-px bg-neutral-800 -z-10"></div>
+<!-- Item: Medicine -->
+<div class="flex items-start gap-4 py-4 border-b border-neutral-800 last:border-0 group">
+<div class="w-12 text-right pt-1 shrink-0">
+<span class="text-xs font-label text-neutral-400 font-medium">7:00 PM</span>
+</div>
+<div class="shrink-0 mt-0.5 relative z-10">
+<div class="w-8 h-8 rounded-lg bg-neutral-800 border border-neutral-700 flex items-center justify-center text-rose-300">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">medical_services</span>
+</div>
+</div>
+<div class="flex-1 min-w-0 pt-0.5 pb-2">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h3 class="font-body text-base font-semibold text-neutral-100 truncate">Medicine given</h3>
+<p class="font-body text-sm text-neutral-400 mt-0.5 line-clamp-2">Heartworm chewable</p>
+</div>
+<span class="shrink-0 px-2 py-0.5 bg-neutral-800 text-neutral-300 rounded text-xs font-label mt-0.5">Gaurav</span>
+</div>
+</div>
+</div>
+<!-- Item: Dinner -->
+<div class="flex items-start gap-4 py-4 border-b border-neutral-800 last:border-0 group">
+<div class="w-12 text-right pt-1 shrink-0">
+<span class="text-xs font-label text-neutral-400 font-medium">6:30 PM</span>
+</div>
+<div class="shrink-0 mt-0.5 relative z-10">
+<div class="w-8 h-8 rounded-lg bg-neutral-800 border border-neutral-700 flex items-center justify-center text-amber-300">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+</div>
+<div class="flex-1 min-w-0 pt-0.5 pb-2">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h3 class="font-body text-base font-semibold text-neutral-100 truncate">Dinner fed</h3>
+<p class="font-body text-sm text-neutral-400 mt-0.5 line-clamp-2">1 cup kibble + topper</p>
+</div>
+<span class="shrink-0 px-2 py-0.5 bg-neutral-800 text-neutral-300 rounded text-xs font-label mt-0.5">Mom</span>
+</div>
+</div>
+</div>
+<!-- Item: Evening Walk -->
+<div class="flex items-start gap-4 py-4 border-b border-neutral-800 last:border-0 group">
+<div class="w-12 text-right pt-1 shrink-0">
+<span class="text-xs font-label text-neutral-400 font-medium">5:15 PM</span>
+</div>
+<div class="shrink-0 mt-0.5 relative z-10">
+<div class="w-8 h-8 rounded-lg bg-neutral-800 border border-neutral-700 flex items-center justify-center text-blue-300">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">directions_walk</span>
+</div>
+</div>
+<div class="flex-1 min-w-0 pt-0.5 pb-2">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h3 class="font-body text-base font-semibold text-neutral-100 truncate">Evening Walk</h3>
+<p class="font-body text-sm text-neutral-400 mt-0.5 line-clamp-2">45 mins around the park</p>
+</div>
+<span class="shrink-0 px-2 py-0.5 bg-neutral-800 text-neutral-300 rounded text-xs font-label mt-0.5">Dad</span>
+</div>
+</div>
+</div>
+<!-- Item: Potty -->
+<div class="flex items-start gap-4 py-4 border-b border-neutral-800 last:border-0 group">
+<div class="w-12 text-right pt-1 shrink-0">
+<span class="text-xs font-label text-neutral-400 font-medium">1:00 PM</span>
+</div>
+<div class="shrink-0 mt-0.5 relative z-10">
+<div class="w-8 h-8 rounded-lg bg-neutral-800 border border-neutral-700 flex items-center justify-center text-yellow-500">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">water_drop</span>
+</div>
+</div>
+<div class="flex-1 min-w-0 pt-0.5 pb-2">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h3 class="font-body text-base font-semibold text-neutral-100 truncate">Potty Break</h3>
+<p class="font-body text-sm text-neutral-400 mt-0.5 line-clamp-2">Backyard pee</p>
+</div>
+<span class="shrink-0 px-2 py-0.5 bg-neutral-800 text-neutral-300 rounded text-xs font-label mt-0.5">Mom</span>
+</div>
+</div>
+</div>
+<!-- Item: Breakfast -->
+<div class="flex items-start gap-4 py-4 group">
+<div class="w-12 text-right pt-1 shrink-0">
+<span class="text-xs font-label text-neutral-400 font-medium">8:00 AM</span>
+</div>
+<div class="shrink-0 mt-0.5 relative z-10">
+<div class="w-8 h-8 rounded-lg bg-neutral-800 border border-neutral-700 flex items-center justify-center text-amber-300">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+</div>
+<div class="flex-1 min-w-0 pt-0.5 pb-2">
+<div class="flex items-start justify-between gap-2">
+<div>
+<h3 class="font-body text-base font-semibold text-neutral-100 truncate">Breakfast</h3>
+<p class="font-body text-sm text-neutral-400 mt-0.5 line-clamp-2">1 cup kibble</p>
+</div>
+<span class="shrink-0 px-2 py-0.5 bg-neutral-800 text-neutral-300 rounded text-xs font-label mt-0.5">Dad</span>
+</div>
+</div>
+</div>
+<!-- Start of Day Marker -->
+<div class="flex items-center gap-4 mt-6 mb-8 opacity-60">
+<div class="w-12 shrink-0"></div>
+<div class="h-px bg-neutral-800 flex-1"></div>
+<span class="text-xs font-label text-neutral-500 uppercase tracking-wider shrink-0">Start of Day</span>
+<div class="h-px bg-neutral-800 flex-1"></div>
+</div>
+</div>
+</main>
+<!-- FAB -->
+<button class="fixed bottom-24 right-4 w-14 h-14 bg-green-400 hover:bg-green-300 active:bg-green-500 text-neutral-950 rounded-xl shadow-lg flex items-center justify-center z-40 transition-transform active:scale-95">
+<span class="material-symbols-outlined text-3xl font-bold">add</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 py-2 bg-neutral-900 border-t border-neutral-800">
+<!-- Routine (Inactive) -->
+<a class="flex flex-col items-center justify-center text-neutral-400 p-2 hover:text-green-300 active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined mb-1">event_repeat</span>
+<span class="font-label text-xs uppercase tracking-wider">Routine</span>
+</a>
+<!-- Timeline (Active) -->
+<a class="flex flex-col items-center justify-center text-green-400 font-bold bg-neutral-800 rounded-xl p-2 active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined mb-1" style="font-variation-settings: 'FILL' 1;">timeline</span>
+<span class="font-label text-xs uppercase tracking-wider">Timeline</span>
+</a>
+<!-- Stats (Inactive) -->
+<a class="flex flex-col items-center justify-center text-neutral-400 p-2 hover:text-green-300 active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined mb-1">leaderboard</span>
+<span class="font-label text-xs uppercase tracking-wider">Stats</span>
+</a>
+<!-- Settings (Inactive) -->
+<a class="flex flex-col items-center justify-center text-neutral-400 p-2 hover:text-green-300 active:scale-90 transition-all" href="#">
+<span class="material-symbols-outlined mb-1">settings</span>
+<span class="font-label text-xs uppercase tracking-wider">Settings</span>
+</a>
+</nav>
+</body></html>
